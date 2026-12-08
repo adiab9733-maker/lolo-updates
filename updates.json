@@ -1,0 +1,40 @@
+{
+  "apps": [
+    {
+      "package": "com.lolo.reader",
+      "name": "مستند",
+      "versionCode": 18,
+      "versionName": "3.5",
+      "file": "apps/mostanad.apk",
+      "sha256": "9d857a93e9dafb4a816ff67256a0d37a3bdde5b3e31aae499bfb38c1f740bc4f",
+      "notes": ""
+    },
+    {
+      "package": "com.lolo.scan",
+      "name": "Lolo Scan",
+      "versionCode": 7,
+      "versionName": "5.1",
+      "file": "apps/lolo-scan.apk",
+      "sha256": "d5f0d7862975fd9a09931cb3c1dc26dd3aa247b82114270dea18111cb41051cc",
+      "notes": ""
+    },
+    {
+      "package": "com.lolo.crossword",
+      "name": "كلمات متقاطعة",
+      "versionCode": 6,
+      "versionName": "2.0",
+      "file": "apps/crossword.apk",
+      "sha256": "e64914979a23b531276556733bb97c6be6e9a4f7e3ff62076904d2a872a3e81b",
+      "notes": ""
+    },
+    {
+      "package": "com.lolo.updater",
+      "name": "تحديثات لولو",
+      "versionCode": 1,
+      "versionName": "1.0",
+      "file": "apps/lolo-updater.apk",
+      "sha256": "ffd5f6793b7e6ffddf5861c656cb1abe5410ad7e5005fe63b3c44636bde43ae7",
+      "notes": ""
+    }
+  ]
+}
