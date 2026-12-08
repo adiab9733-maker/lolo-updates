@@ -30,11 +30,11 @@
     {
       "package": "com.lolo.updater",
       "name": "تحديثات لولو",
-      "versionCode": 2,
-      "versionName": "1.1",
+      "versionCode": 3,
+      "versionName": "1.2",
       "file": "apps/lolo-updater.apk",
-      "sha256": "8d37bb4dbf9664e2a261c907572ce8001caed21e4b909271bde341d9706340dc",
-      "notes": ""
+      "sha256": "0292eca41a2f897afd2865b6ecc67a7579ab16b38bff757334e45eb6bcc397aa",
+      "notes": "اختيار اللغة: عربي، English، Español، Italiano"
     }
   ]
 }
