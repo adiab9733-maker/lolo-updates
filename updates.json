@@ -28,13 +28,22 @@
       "notes": "اختيار اللغة: عربي، English، Español، Italiano، وكل الأوامر بصيغة المذكر"
     },
     {
+      "package": "com.lolo.boardora",
+      "name": "بوردورة",
+      "versionCode": 1,
+      "versionName": "1.0",
+      "file": "apps/boardora.apk",
+      "sha256": "fe6cb5a8e1ffd72348d0289fc5dde8f50bfec539a537b707465fed9da9da1e3c",
+      "notes": "جديد: بوردورة (سبورة ودفاتر ودروس مباشرة) بأربع لغات: عربي، English، Español، Italiano"
+    },
+    {
       "package": "com.lolo.updater",
       "name": "تحديثات لولو",
-      "versionCode": 3,
-      "versionName": "1.2",
+      "versionCode": 4,
+      "versionName": "1.3",
       "file": "apps/lolo-updater.apk",
-      "sha256": "0292eca41a2f897afd2865b6ecc67a7579ab16b38bff757334e45eb6bcc397aa",
-      "notes": "اختيار اللغة: عربي، English، Español، Italiano"
+      "sha256": "c21a3e7b568c43d90161f98e601025d0cf2a09ac8b27f1a753f5e871e6db6ea7",
+      "notes": "جديد: بوردورة (سبورة ودفاتر ودروس مباشرة) بأربع لغات: عربي، English، Español، Italiano"
     }
   ]
 }
