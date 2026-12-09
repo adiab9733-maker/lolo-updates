@@ -3,11 +3,11 @@
     {
       "package": "com.lolo.reader",
       "name": "مستند",
-      "versionCode": 18,
-      "versionName": "3.5",
+      "versionCode": 19,
+      "versionName": "3.6",
       "file": "apps/mostanad.apk",
-      "sha256": "9d857a93e9dafb4a816ff67256a0d37a3bdde5b3e31aae499bfb38c1f740bc4f",
-      "notes": ""
+      "sha256": "a75c2c4496a8557c4d581a1b84806367947b95659b2a7b013c56df47505d628c",
+      "notes": "لغات: عربي وإنجليزي وإسباني وإيطالي (من الإعدادات)، والأوامر كلها بصيغة المذكر"
     },
     {
       "package": "com.lolo.scan",
