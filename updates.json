@@ -12,11 +12,11 @@
     {
       "package": "com.lolo.scan",
       "name": "Lolo Scan",
-      "versionCode": 7,
-      "versionName": "5.1",
+      "versionCode": 8,
+      "versionName": "5.2",
       "file": "apps/lolo-scan.apk",
-      "sha256": "d5f0d7862975fd9a09931cb3c1dc26dd3aa247b82114270dea18111cb41051cc",
-      "notes": ""
+      "sha256": "2cce05eb1cef7ba97ddc388c82ac85cf48407a62855c3ca6e862acf139fac0bd",
+      "notes": "اختيار اللغة: عربي، English، Español، Italiano · النصوص العربية بالفصحى وبصيغة المذكر"
     },
     {
       "package": "com.lolo.crossword",
