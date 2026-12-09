@@ -30,11 +30,11 @@
     {
       "package": "com.lolo.boardora",
       "name": "بوردورة",
-      "versionCode": 1,
-      "versionName": "1.0",
+      "versionCode": 2,
+      "versionName": "1.1",
       "file": "apps/boardora.apk",
-      "sha256": "fe6cb5a8e1ffd72348d0289fc5dde8f50bfec539a537b707465fed9da9da1e3c",
-      "notes": "جديد: بوردورة (سبورة ودفاتر ودروس مباشرة) بأربع لغات: عربي، English، Español، Italiano"
+      "sha256": "df5a709a5fc535ce3ac5e5f2c8d71b7cce8085a3600fd1543d9a9425ce67fab9",
+      "notes": "زرار تحديث جوه التطبيق (من القائمة ومن شاشة الدفاتر)"
     },
     {
       "package": "com.lolo.updater",
