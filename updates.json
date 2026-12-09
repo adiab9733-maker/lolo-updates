@@ -21,11 +21,11 @@
     {
       "package": "com.lolo.crossword",
       "name": "كلمات متقاطعة",
-      "versionCode": 8,
-      "versionName": "2.2",
+      "versionCode": 9,
+      "versionName": "2.3",
       "file": "apps/crossword.apk",
-      "sha256": "4622c795c095fe52f05756c879c726691189c6d9001a28f8a496ffe438a74747",
-      "notes": "زرار «تحديث» جوه التطبيق"
+      "sha256": "88e3f52b239c3d541743207c3f34d8e6e9436ebe9399a4500cae1159968be5c7",
+      "notes": "الكتابة بالقلم على التابلت، كيبورد الجهاز، وزرار الرئيسية"
     },
     {
       "package": "com.lolo.boardora",
