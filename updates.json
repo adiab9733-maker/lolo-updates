@@ -12,11 +12,11 @@
     {
       "package": "com.lolo.scan",
       "name": "Lolo Scan",
-      "versionCode": 10,
-      "versionName": "5.4",
+      "versionCode": 11,
+      "versionName": "5.5",
       "file": "apps/lolo-scan.apk",
-      "sha256": "0679df9350fdba520282dcfdc77a9896865fafa5865ea707a421acccb14034ca",
-      "notes": "زر التحقق من التحديث في الإعدادات، وزر الرجوع إلى الصفحة الرئيسية في كل الشاشات"
+      "sha256": "d36965fdaa1f73a0d3393b9ce16d1af5b55f999b250af02fdee9fb76cfcd7ee5",
+      "notes": "تحسين القص التلقائي لحواف الورقة، وإصلاح سحب نقاط القص اليدوي"
     },
     {
       "package": "com.lolo.crossword",
