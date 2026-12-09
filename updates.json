@@ -30,11 +30,11 @@
     {
       "package": "com.lolo.boardora",
       "name": "بوردورة",
-      "versionCode": 2,
-      "versionName": "1.1",
+      "versionCode": 3,
+      "versionName": "1.2",
       "file": "apps/boardora.apk",
-      "sha256": "df5a709a5fc535ce3ac5e5f2c8d71b7cce8085a3600fd1543d9a9425ce67fab9",
-      "notes": "زرار تحديث جوه التطبيق (من القائمة ومن شاشة الدفاتر)"
+      "sha256": "449e17551286e2bff6ed7f6c22fe47ef1c986642ed0d60c2965b78ad3d7d0bc9",
+      "notes": "زرار الشاشة الرئيسية (أيقونة البيت) يرجّعك لكل الدفاتر"
     },
     {
       "package": "com.lolo.updater",
