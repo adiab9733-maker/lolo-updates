@@ -3,11 +3,11 @@
     {
       "package": "com.lolo.reader",
       "name": "مستند",
-      "versionCode": 19,
-      "versionName": "3.6",
+      "versionCode": 20,
+      "versionName": "3.7",
       "file": "apps/mostanad.apk",
-      "sha256": "a75c2c4496a8557c4d581a1b84806367947b95659b2a7b013c56df47505d628c",
-      "notes": "لغات: عربي وإنجليزي وإسباني وإيطالي (من الإعدادات)، والأوامر كلها بصيغة المذكر"
+      "sha256": "ad0848ae8a844e9a6fd882dd00737fecec610f27411bc764ced3f93484abf889",
+      "notes": "تعديل النص جوه ملفات Word وPDF، أدوات تنسيق للوورد، وزرار تحديث جوه التطبيق"
     },
     {
       "package": "com.lolo.scan",
