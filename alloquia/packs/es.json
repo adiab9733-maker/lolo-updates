@@ -1,0 +1,24 @@
+{
+  "lang": "es",
+  "stories": [
+    {
+      "id": "es-st-carta", "level": "B1", "title": "La carta olvidada", "titleAr": "الجواب المنسي",
+      "text": "Al mudarse a un piso nuevo, Daniel encontró una carta vieja detrás de un armario. Estaba dirigida a una tal Elena y tenía fecha de 1987. Durante una semana dudó si abrirla. Al final, decidió buscar a Elena en el barrio. La vecina del quinto la conocía: era su madre. Cuando Elena leyó la carta, se le llenaron los ojos de lágrimas. Era de su primer amor, y nunca había recibido respuesta.",
+      "ar": "لما دانيال نقل شقة جديدة، لقى جواب قديم ورا دولاب. كان باسم واحدة اسمها إيلينا وتاريخه ١٩٨٧. فضل أسبوع متردد يفتحه ولا لأ. في الآخر قرر يدوّر على إيلينا في الحتة. الجارة اللي في الدور الخامس كانت تعرفها: طلعت أمها. لما إيلينا قرت الجواب، عينيها دمّعت. كان من أول حب في حياتها، وعمره ما وصله رد.",
+      "words": [
+        { "t": "mudarse", "ar": "ينقل (من بيت لبيت)" }, { "t": "el piso", "ar": "الشقة" }, { "t": "dudar", "ar": "يتردد" },
+        { "t": "el barrio", "ar": "الحتة" }, { "t": "la vecina", "ar": "الجارة" }, { "t": "las lágrimas", "ar": "الدموع" }
+      ],
+      "questions": [
+        { "q": "دانيال لقى الجواب فين؟", "options": ["تحت السرير", "ورا دولاب", "في صندوق البوسطة"], "answer": 1 },
+        { "q": "تاريخ الجواب كان إيه؟", "options": ["١٩٧٨", "١٩٨٧", "١٩٩٧"], "answer": 1 },
+        { "q": "مين ساعده يلاقي إيلينا؟", "options": ["الجارة", "البواب", "صاحبه"], "answer": 0 },
+        { "q": "الجواب كان من مين؟", "options": ["أخوها", "أول حب ليها", "صاحبتها"], "answer": 1 }
+      ]
+    }
+  ],
+  "proverbs": [
+    { "id": "es-pr-andas", "t": "Dime con quién andas y te diré quién eres.", "literal": "قولي إنت ماشي مع مين وأنا أقولك إنت مين.", "meaning": "الصاحب ساحب: صحابك بيبيّنوا إنت مين.", "example": { "t": "Siempre está con gente trabajadora; dime con quién andas y te diré quién eres.", "ar": "دايمًا مع ناس شغّيلة، والصاحب ساحب." } },
+    { "id": "es-pr-caballo", "t": "A caballo regalado no se le mira el diente.", "literal": "الحصان اللي جايلك هدية متبصّش على سنانه.", "meaning": "الهدية متتنقدش، خدها وإنت مبسوط.", "example": { "t": "La bici es vieja, pero a caballo regalado no se le mira el diente.", "ar": "العجلة قديمة، بس الهدية متتنقدش." } }
+  ]
+}

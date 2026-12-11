@@ -1,0 +1,24 @@
+{
+  "lang": "it",
+  "stories": [
+    {
+      "id": "it-st-ricetta", "level": "B1", "title": "La ricetta della nonna", "titleAr": "وصفة الجدة",
+      "text": "Quando la nonna di Paolo è andata in ospedale, la famiglia ha deciso di preparare il suo famoso ragù per la domenica. Nessuno però conosceva la ricetta. Paolo ha cercato in cucina e ha trovato un quaderno pieno di appunti. Le istruzioni erano strane: «Un pizzico di pazienza, due cucchiai di allegria». Alla fine il ragù non era perfetto, ma quando la nonna è tornata a casa ha detto che era il migliore della sua vita.",
+      "ar": "لما جدة باولو دخلت المستشفى، العيلة قررت تعمل صلصة الراجو المشهورة بتاعتها يوم الحد. بس محدش كان يعرف الوصفة. باولو دوّر في المطبخ ولقى كشكول مليان ملاحظات. التعليمات كانت غريبة: «رشة صبر، ومعلقتين فرحة». في الآخر الراجو مطلعش مظبوط، بس لما الجدة رجعت البيت قالت إنه أحلى راجو في حياتها.",
+      "words": [
+        { "t": "il pizzico", "ar": "الرشة" }, { "t": "la pazienza", "ar": "الصبر" }, { "t": "il quaderno", "ar": "الكشكول" },
+        { "t": "gli appunti", "ar": "الملاحظات" }, { "t": "il cucchiaio", "ar": "المعلقة" }, { "t": "l'allegria", "ar": "الفرحة" }
+      ],
+      "questions": [
+        { "q": "الجدة كانت فين؟", "options": ["في المستشفى", "مسافرة", "عند جيرانها"], "answer": 0 },
+        { "q": "العيلة كانت عايزة تعمل إيه؟", "options": ["بيتزا", "راجو", "تورتة"], "answer": 1 },
+        { "q": "باولو لقى الوصفة فين؟", "options": ["على النت", "في كشكول", "على التلاجة"], "answer": 1 },
+        { "q": "الجدة قالت إيه عن الراجو؟", "options": ["ناقصه ملح", "أحلى واحد في حياتها", "مش زي بتاعها"], "answer": 1 }
+      ]
+    }
+  ],
+  "proverbs": [
+    { "id": "it-pr-piano", "t": "Chi va piano va sano e va lontano.", "literal": "اللي ماشي براحة ماشي سليم وبيوصل بعيد.", "meaning": "في التأنّي السلامة.", "example": { "t": "Non correre con lo studio: chi va piano va sano e va lontano.", "ar": "متستعجلش في المذاكرة: في التأني السلامة." } },
+    { "id": "it-pr-abito", "t": "L'abito non fa il monaco.", "literal": "الهدوم مبتعملش الراهب.", "meaning": "متحكمش على حد من شكله.", "example": { "t": "Sembra severo, ma l'abito non fa il monaco: è gentilissimo.", "ar": "شكله صارم، بس متحكمش من الشكل: ده لطيف جدًا." } }
+  ]
+}
