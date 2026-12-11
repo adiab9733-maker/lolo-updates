@@ -2,23 +2,298 @@
   "lang": "it",
   "stories": [
     {
-      "id": "it-st-ricetta", "level": "B1", "title": "La ricetta della nonna", "titleAr": "وصفة الجدة",
+      "id": "it-b1-st-ricetta",
+      "level": "B1",
+      "title": "La ricetta della nonna",
+      "titleAr": "وصفة الجدة",
       "text": "Quando la nonna di Paolo è andata in ospedale, la famiglia ha deciso di preparare il suo famoso ragù per la domenica. Nessuno però conosceva la ricetta. Paolo ha cercato in cucina e ha trovato un quaderno pieno di appunti. Le istruzioni erano strane: «Un pizzico di pazienza, due cucchiai di allegria». Alla fine il ragù non era perfetto, ma quando la nonna è tornata a casa ha detto che era il migliore della sua vita.",
       "ar": "لما جدة باولو دخلت المستشفى، العيلة قررت تعمل صلصة الراجو المشهورة بتاعتها يوم الحد. بس محدش كان يعرف الوصفة. باولو دوّر في المطبخ ولقى كشكول مليان ملاحظات. التعليمات كانت غريبة: «رشة صبر، ومعلقتين فرحة». في الآخر الراجو مطلعش مظبوط، بس لما الجدة رجعت البيت قالت إنه أحلى راجو في حياتها.",
       "words": [
-        { "t": "il pizzico", "ar": "الرشة" }, { "t": "la pazienza", "ar": "الصبر" }, { "t": "il quaderno", "ar": "الكشكول" },
-        { "t": "gli appunti", "ar": "الملاحظات" }, { "t": "il cucchiaio", "ar": "المعلقة" }, { "t": "l'allegria", "ar": "الفرحة" }
+        {
+          "t": "il pizzico",
+          "ar": "الرشة",
+          "forms": [
+            "pizzico"
+          ]
+        },
+        {
+          "t": "la pazienza",
+          "ar": "الصبر",
+          "forms": [
+            "pazienza"
+          ]
+        },
+        {
+          "t": "il quaderno",
+          "ar": "الكشكول",
+          "forms": [
+            "quaderno"
+          ]
+        },
+        {
+          "t": "gli appunti",
+          "ar": "الملاحظات",
+          "forms": [
+            "appunti"
+          ]
+        },
+        {
+          "t": "il cucchiaio",
+          "ar": "المعلقة",
+          "forms": [
+            "cucchiai"
+          ]
+        },
+        {
+          "t": "l'allegria",
+          "ar": "الفرحة",
+          "forms": [
+            "allegria"
+          ]
+        }
       ],
       "questions": [
-        { "q": "الجدة كانت فين؟", "options": ["في المستشفى", "مسافرة", "عند جيرانها"], "answer": 0 },
-        { "q": "العيلة كانت عايزة تعمل إيه؟", "options": ["بيتزا", "راجو", "تورتة"], "answer": 1 },
-        { "q": "باولو لقى الوصفة فين؟", "options": ["على النت", "في كشكول", "على التلاجة"], "answer": 1 },
-        { "q": "الجدة قالت إيه عن الراجو؟", "options": ["ناقصه ملح", "أحلى واحد في حياتها", "مش زي بتاعها"], "answer": 1 }
+        {
+          "q": "الجدة كانت فين؟",
+          "options": [
+            "في المستشفى",
+            "مسافرة",
+            "عند جيرانها"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "العيلة كانت عايزة تعمل إيه؟",
+          "options": [
+            "بيتزا",
+            "راجو",
+            "تورتة"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "باولو لقى الوصفة فين؟",
+          "options": [
+            "على النت",
+            "في كشكول",
+            "على التلاجة"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "الجدة قالت إيه عن الراجو؟",
+          "options": [
+            "ناقصه ملح",
+            "أحلى واحد في حياتها",
+            "مش زي بتاعها"
+          ],
+          "answer": 1
+        }
       ]
     }
   ],
   "proverbs": [
-    { "id": "it-pr-piano", "t": "Chi va piano va sano e va lontano.", "literal": "اللي ماشي براحة ماشي سليم وبيوصل بعيد.", "meaning": "في التأنّي السلامة.", "example": { "t": "Non correre con lo studio: chi va piano va sano e va lontano.", "ar": "متستعجلش في المذاكرة: في التأني السلامة." } },
-    { "id": "it-pr-abito", "t": "L'abito non fa il monaco.", "literal": "الهدوم مبتعملش الراهب.", "meaning": "متحكمش على حد من شكله.", "example": { "t": "Sembra severo, ma l'abito non fa il monaco: è gentilissimo.", "ar": "شكله صارم، بس متحكمش من الشكل: ده لطيف جدًا." } }
+    {
+      "id": "it-pr-piano",
+      "t": "Chi va piano va sano e va lontano.",
+      "literal": "اللي ماشي براحة ماشي سليم وبيوصل بعيد.",
+      "meaning": "اللي ماشي على مهله بيوصل: الاستعجال بيبوّظ الدنيا.",
+      "example": {
+        "t": "Non correre con lo studio: chi va piano va sano e va lontano.",
+        "ar": "متستعجلش في المذاكرة: اللي ماشي على مهله بيوصل."
+      }
+    },
+    {
+      "id": "it-pr-abito",
+      "t": "L'abito non fa il monaco.",
+      "literal": "الهدوم مبتعملش الراهب.",
+      "meaning": "متحكمش على حد من شكله.",
+      "example": {
+        "t": "Sembra severo, ma l'abito non fa il monaco: è gentilissimo.",
+        "ar": "شكله صارم، بس متحكمش من الشكل: ده لطيف جدًا."
+      }
+    }
+  ],
+  "words": [
+    {
+      "id": "it-w-farmacia",
+      "t": "la farmacia",
+      "ar": "الأجزخانة",
+      "topic": "medical"
+    },
+    {
+      "id": "it-w-compressa",
+      "t": "la compressa",
+      "ar": "البرشامة",
+      "topic": "medical"
+    },
+    {
+      "id": "it-w-sciroppo",
+      "t": "lo sciroppo",
+      "ar": "الشراب (الدوا)",
+      "topic": "medical"
+    },
+    {
+      "id": "it-w-tosse",
+      "t": "la tosse",
+      "ar": "الكحة",
+      "topic": "medical"
+    },
+    {
+      "id": "it-w-allergia",
+      "t": "l'allergia",
+      "ar": "الحساسية",
+      "topic": "medical"
+    },
+    {
+      "id": "it-w-pronto-soccorso",
+      "t": "il pronto soccorso",
+      "ar": "الطوارئ",
+      "topic": "medical"
+    },
+    {
+      "id": "it-w-giudice",
+      "t": "il giudice",
+      "ar": "القاضي",
+      "topic": "legal"
+    },
+    {
+      "id": "it-w-processo",
+      "t": "il processo",
+      "ar": "المحاكمة",
+      "topic": "legal"
+    },
+    {
+      "id": "it-w-denuncia",
+      "t": "la denuncia",
+      "ar": "البلاغ",
+      "topic": "legal"
+    },
+    {
+      "id": "it-w-testimone",
+      "t": "il testimone",
+      "ar": "الشاهد",
+      "topic": "legal"
+    },
+    {
+      "id": "it-w-firma",
+      "t": "la firma",
+      "ar": "الإمضا",
+      "topic": "legal"
+    },
+    {
+      "id": "it-w-permesso-di-soggiorno",
+      "t": "il permesso di soggiorno",
+      "ar": "تصريح الإقامة",
+      "topic": "legal"
+    },
+    {
+      "id": "it-w-colloquio",
+      "t": "il colloquio",
+      "ar": "المقابلة (شغل)",
+      "topic": "work"
+    },
+    {
+      "id": "it-w-curriculum",
+      "t": "il curriculum",
+      "ar": "السي في",
+      "topic": "work"
+    },
+    {
+      "id": "it-w-orario",
+      "t": "l'orario",
+      "ar": "مواعيد الشغل",
+      "topic": "work"
+    },
+    {
+      "id": "it-w-collega",
+      "t": "il collega",
+      "ar": "زميل الشغل",
+      "topic": "work"
+    },
+    {
+      "id": "it-w-ferie",
+      "t": "le ferie",
+      "ar": "الأجازة",
+      "topic": "work"
+    },
+    {
+      "id": "it-w-azienda",
+      "t": "l'azienda",
+      "ar": "الشركة",
+      "topic": "work"
+    },
+    {
+      "id": "it-w-binario",
+      "t": "il binario",
+      "ar": "الرصيف (في المحطة)",
+      "topic": "travel"
+    },
+    {
+      "id": "it-w-carta-d-imbarco",
+      "t": "la carta d'imbarco",
+      "ar": "كارت الصعود للطيارة",
+      "topic": "travel"
+    },
+    {
+      "id": "it-w-ritardo",
+      "t": "il ritardo",
+      "ar": "التأخير",
+      "topic": "travel"
+    },
+    {
+      "id": "it-w-prenotazione",
+      "t": "la prenotazione",
+      "ar": "الحجز",
+      "topic": "travel"
+    },
+    {
+      "id": "it-w-bagaglio-a-mano",
+      "t": "il bagaglio a mano",
+      "ar": "شنطة الإيد",
+      "topic": "travel"
+    },
+    {
+      "id": "it-w-dogana",
+      "t": "la dogana",
+      "ar": "الجمارك",
+      "topic": "travel"
+    },
+    {
+      "id": "it-w-colazione",
+      "t": "la colazione",
+      "ar": "الفطار",
+      "topic": "food"
+    },
+    {
+      "id": "it-w-cena",
+      "t": "la cena",
+      "ar": "العشا",
+      "topic": "food"
+    },
+    {
+      "id": "it-w-olio-d-oliva",
+      "t": "l'olio d'oliva",
+      "ar": "زيت الزيتون",
+      "topic": "food"
+    },
+    {
+      "id": "it-w-carne",
+      "t": "la carne",
+      "ar": "اللحمة",
+      "topic": "food"
+    },
+    {
+      "id": "it-w-pesce",
+      "t": "il pesce",
+      "ar": "السمك",
+      "topic": "food"
+    },
+    {
+      "id": "it-w-dolce",
+      "t": "il dolce",
+      "ar": "الحلو (بعد الأكل)",
+      "topic": "food"
+    }
   ]
 }

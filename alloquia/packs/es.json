@@ -2,23 +2,298 @@
   "lang": "es",
   "stories": [
     {
-      "id": "es-st-carta", "level": "B1", "title": "La carta olvidada", "titleAr": "الجواب المنسي",
+      "id": "es-b1-st-carta",
+      "level": "B1",
+      "title": "La carta olvidada",
+      "titleAr": "الجواب المنسي",
       "text": "Al mudarse a un piso nuevo, Daniel encontró una carta vieja detrás de un armario. Estaba dirigida a una tal Elena y tenía fecha de 1987. Durante una semana dudó si abrirla. Al final, decidió buscar a Elena en el barrio. La vecina del quinto la conocía: era su madre. Cuando Elena leyó la carta, se le llenaron los ojos de lágrimas. Era de su primer amor, y nunca había recibido respuesta.",
       "ar": "لما دانيال نقل شقة جديدة، لقى جواب قديم ورا دولاب. كان باسم واحدة اسمها إيلينا وتاريخه ١٩٨٧. فضل أسبوع متردد يفتحه ولا لأ. في الآخر قرر يدوّر على إيلينا في الحتة. الجارة اللي في الدور الخامس كانت تعرفها: طلعت أمها. لما إيلينا قرت الجواب، عينيها دمّعت. كان من أول حب في حياتها، وعمره ما وصله رد.",
       "words": [
-        { "t": "mudarse", "ar": "ينقل (من بيت لبيت)" }, { "t": "el piso", "ar": "الشقة" }, { "t": "dudar", "ar": "يتردد" },
-        { "t": "el barrio", "ar": "الحتة" }, { "t": "la vecina", "ar": "الجارة" }, { "t": "las lágrimas", "ar": "الدموع" }
+        {
+          "t": "mudarse",
+          "ar": "ينقل (من بيت لبيت)",
+          "forms": [
+            "mudarse"
+          ]
+        },
+        {
+          "t": "el piso",
+          "ar": "الشقة",
+          "forms": [
+            "piso"
+          ]
+        },
+        {
+          "t": "dudar",
+          "ar": "يتردد",
+          "forms": [
+            "dudó"
+          ]
+        },
+        {
+          "t": "el barrio",
+          "ar": "الحتة",
+          "forms": [
+            "barrio"
+          ]
+        },
+        {
+          "t": "la vecina",
+          "ar": "الجارة",
+          "forms": [
+            "vecina"
+          ]
+        },
+        {
+          "t": "las lágrimas",
+          "ar": "الدموع",
+          "forms": [
+            "lágrimas"
+          ]
+        }
       ],
       "questions": [
-        { "q": "دانيال لقى الجواب فين؟", "options": ["تحت السرير", "ورا دولاب", "في صندوق البوسطة"], "answer": 1 },
-        { "q": "تاريخ الجواب كان إيه؟", "options": ["١٩٧٨", "١٩٨٧", "١٩٩٧"], "answer": 1 },
-        { "q": "مين ساعده يلاقي إيلينا؟", "options": ["الجارة", "البواب", "صاحبه"], "answer": 0 },
-        { "q": "الجواب كان من مين؟", "options": ["أخوها", "أول حب ليها", "صاحبتها"], "answer": 1 }
+        {
+          "q": "دانيال لقى الجواب فين؟",
+          "options": [
+            "تحت السرير",
+            "ورا دولاب",
+            "في صندوق البوسطة"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "تاريخ الجواب كان إيه؟",
+          "options": [
+            "١٩٧٨",
+            "١٩٨٧",
+            "١٩٩٧"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "مين ساعده يلاقي إيلينا؟",
+          "options": [
+            "الجارة",
+            "البواب",
+            "صاحبه"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "الجواب كان من مين؟",
+          "options": [
+            "أخوها",
+            "أول حب ليها",
+            "صاحبتها"
+          ],
+          "answer": 1
+        }
       ]
     }
   ],
   "proverbs": [
-    { "id": "es-pr-andas", "t": "Dime con quién andas y te diré quién eres.", "literal": "قولي إنت ماشي مع مين وأنا أقولك إنت مين.", "meaning": "الصاحب ساحب: صحابك بيبيّنوا إنت مين.", "example": { "t": "Siempre está con gente trabajadora; dime con quién andas y te diré quién eres.", "ar": "دايمًا مع ناس شغّيلة، والصاحب ساحب." } },
-    { "id": "es-pr-caballo", "t": "A caballo regalado no se le mira el diente.", "literal": "الحصان اللي جايلك هدية متبصّش على سنانه.", "meaning": "الهدية متتنقدش، خدها وإنت مبسوط.", "example": { "t": "La bici es vieja, pero a caballo regalado no se le mira el diente.", "ar": "العجلة قديمة، بس الهدية متتنقدش." } }
+    {
+      "id": "es-pr-andas",
+      "t": "Dime con quién andas y te diré quién eres.",
+      "literal": "قولي إنت ماشي مع مين وأنا أقولك إنت مين.",
+      "meaning": "الصاحب ساحب: صحابك بيبيّنوا إنت مين.",
+      "example": {
+        "t": "Siempre está con gente trabajadora; dime con quién andas y te diré quién eres.",
+        "ar": "دايمًا مع ناس شغّيلة، والصاحب ساحب."
+      }
+    },
+    {
+      "id": "es-pr-caballo",
+      "t": "A caballo regalado no se le mira el diente.",
+      "literal": "الحصان اللي جايلك هدية متبصّش على سنانه.",
+      "meaning": "الهدية متتنقدش، خدها وإنت مبسوط.",
+      "example": {
+        "t": "La bici es vieja, pero a caballo regalado no se le mira el diente.",
+        "ar": "العجلة قديمة، بس الهدية متتنقدش."
+      }
+    }
+  ],
+  "words": [
+    {
+      "id": "es-w-farmacia",
+      "t": "la farmacia",
+      "ar": "الأجزخانة",
+      "topic": "medical"
+    },
+    {
+      "id": "es-w-pastilla",
+      "t": "la pastilla",
+      "ar": "البرشامة",
+      "topic": "medical"
+    },
+    {
+      "id": "es-w-jarabe",
+      "t": "el jarabe",
+      "ar": "الشراب (الدوا)",
+      "topic": "medical"
+    },
+    {
+      "id": "es-w-tos",
+      "t": "la tos",
+      "ar": "الكحة",
+      "topic": "medical"
+    },
+    {
+      "id": "es-w-alergia",
+      "t": "la alergia",
+      "ar": "الحساسية",
+      "topic": "medical"
+    },
+    {
+      "id": "es-w-cita-medica",
+      "t": "la cita médica",
+      "ar": "ميعاد الدكتور",
+      "topic": "medical"
+    },
+    {
+      "id": "es-w-juez",
+      "t": "el juez",
+      "ar": "القاضي",
+      "topic": "legal"
+    },
+    {
+      "id": "es-w-juicio",
+      "t": "el juicio",
+      "ar": "المحاكمة",
+      "topic": "legal"
+    },
+    {
+      "id": "es-w-denuncia",
+      "t": "la denuncia",
+      "ar": "البلاغ",
+      "topic": "legal"
+    },
+    {
+      "id": "es-w-testigo",
+      "t": "el testigo",
+      "ar": "الشاهد",
+      "topic": "legal"
+    },
+    {
+      "id": "es-w-firma",
+      "t": "la firma",
+      "ar": "الإمضا",
+      "topic": "legal"
+    },
+    {
+      "id": "es-w-permiso-de-residencia",
+      "t": "el permiso de residencia",
+      "ar": "تصريح الإقامة",
+      "topic": "legal"
+    },
+    {
+      "id": "es-w-entrevista",
+      "t": "la entrevista",
+      "ar": "المقابلة (شغل)",
+      "topic": "work"
+    },
+    {
+      "id": "es-w-curriculum",
+      "t": "el currículum",
+      "ar": "السي في",
+      "topic": "work"
+    },
+    {
+      "id": "es-w-horario",
+      "t": "el horario",
+      "ar": "مواعيد الشغل",
+      "topic": "work"
+    },
+    {
+      "id": "es-w-companero-de-trabajo",
+      "t": "el compañero de trabajo",
+      "ar": "زميل الشغل",
+      "topic": "work"
+    },
+    {
+      "id": "es-w-s-vacaciones",
+      "t": "las vacaciones",
+      "ar": "الأجازة",
+      "topic": "work"
+    },
+    {
+      "id": "es-w-empresa",
+      "t": "la empresa",
+      "ar": "الشركة",
+      "topic": "work"
+    },
+    {
+      "id": "es-w-anden",
+      "t": "el andén",
+      "ar": "الرصيف (في المحطة)",
+      "topic": "travel"
+    },
+    {
+      "id": "es-w-tarjeta-de-embarque",
+      "t": "la tarjeta de embarque",
+      "ar": "كارت الصعود للطيارة",
+      "topic": "travel"
+    },
+    {
+      "id": "es-w-retraso",
+      "t": "el retraso",
+      "ar": "التأخير",
+      "topic": "travel"
+    },
+    {
+      "id": "es-w-reserva",
+      "t": "la reserva",
+      "ar": "الحجز",
+      "topic": "travel"
+    },
+    {
+      "id": "es-w-equipaje-de-mano",
+      "t": "el equipaje de mano",
+      "ar": "شنطة الإيد",
+      "topic": "travel"
+    },
+    {
+      "id": "es-w-aduana",
+      "t": "la aduana",
+      "ar": "الجمارك",
+      "topic": "travel"
+    },
+    {
+      "id": "es-w-desayuno",
+      "t": "el desayuno",
+      "ar": "الفطار",
+      "topic": "food"
+    },
+    {
+      "id": "es-w-cena",
+      "t": "la cena",
+      "ar": "العشا",
+      "topic": "food"
+    },
+    {
+      "id": "es-w-aceite-de-oliva",
+      "t": "el aceite de oliva",
+      "ar": "زيت الزيتون",
+      "topic": "food"
+    },
+    {
+      "id": "es-w-carne",
+      "t": "la carne",
+      "ar": "اللحمة",
+      "topic": "food"
+    },
+    {
+      "id": "es-w-pescado",
+      "t": "el pescado",
+      "ar": "السمك",
+      "topic": "food"
+    },
+    {
+      "id": "es-w-postre",
+      "t": "el postre",
+      "ar": "الحلو (بعد الأكل)",
+      "topic": "food"
+    }
   ]
 }
