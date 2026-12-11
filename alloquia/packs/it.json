@@ -101,7 +101,8 @@
       "example": {
         "t": "Non correre con lo studio: chi va piano va sano e va lontano.",
         "ar": "متستعجلش في المذاكرة: اللي ماشي على مهله بيوصل."
-      }
+      },
+      "level": "B1"
     },
     {
       "id": "it-pr-abito",
@@ -111,7 +112,8 @@
       "example": {
         "t": "Sembra severo, ma l'abito non fa il monaco: è gentilissimo.",
         "ar": "شكله صارم، بس متحكمش من الشكل: ده لطيف جدًا."
-      }
+      },
+      "level": "B1"
     }
   ],
   "words": [

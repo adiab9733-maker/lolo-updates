@@ -101,7 +101,8 @@
       "example": {
         "t": "Siempre está con gente trabajadora; dime con quién andas y te diré quién eres.",
         "ar": "دايمًا مع ناس شغّيلة، والصاحب ساحب."
-      }
+      },
+      "level": "B1"
     },
     {
       "id": "es-pr-caballo",
@@ -111,7 +112,8 @@
       "example": {
         "t": "La bici es vieja, pero a caballo regalado no se le mira el diente.",
         "ar": "العجلة قديمة، بس الهدية متتنقدش."
-      }
+      },
+      "level": "B1"
     }
   ],
   "words": [
